@@ -23,6 +23,7 @@ def install_deps():
               "libgtk-3-dev",
               "libpulse-dev",
               "libtool",
+              "libwebp-dev",
               "p7zip-full",
               "subversion",
               "gzip",
